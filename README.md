@@ -1,6 +1,7 @@
 
 # Gait Analysis Toolkit
-Gait Analysis Toolkit 🔗 **toolkit:** https://alameda.catalink.eu/ga_ntnu.html
+Gait Analysis Toolkit: https://alameda.catalink.eu/ga_ntnu.html
+
 Applications include remote monitoring of Parkinson’s disease, stroke rehabilitation, and activity tracking in healthcare and smart environments. A machine learning-based gait analysis system using wearable inertial sensors to recognize common human activities of daily living (ADLs), such as:
 - 🚶 Walking
 - 🏃 Jogging
