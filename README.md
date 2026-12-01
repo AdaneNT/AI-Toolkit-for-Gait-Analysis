@@ -66,14 +66,20 @@ http://localhost:8088/apidocs
 Use X_test_raw.txt to test the API endpoint /predict.
 
 ## Dataset Information
-###  Smart Belt Dataset(Custom-Collected)
-This toolkit uses a pre-trained model trained on a custom smartphone-based dataset collected from wearable inertial sensors (IMUs):
-- We collected from 12 participants using a custom belt with 3 IMU sensors (sampling rate: 100 Hz)
-- Activities: Walking, walking upstairs/downstairs, sitting, standing, lying
+
+### Smart Belt Dataset (Custom-Collected)
+This toolkit uses a pre-trained model trained on a custom
+dataset collected using wearable inertial measurement units (IMUs):
+
+- Data collected from 12 participants using a custom belt
+  with 3 IMU sensors (sampling rate: 100 Hz)
+- Activities: Walking, walking upstairs/downstairs, sitting,
+  standing, and lying
 - Annotated using [**NOVA**](https://github.com/hcmlab/nova)
-- Dataset available in the [`Datasets/`](./Datasets/) folder (`smart_belt_dataset.csv`)  
-  or [external link](https://alamedaproject.eu/)
+- Dataset available in the [`Datasets/`](https://github.com/AdaneNT/Deep-Learning-for-Human-Activity-Recogntion/tree/main/Datasets)
+  folder (`smart_belt_dataset.csv`)
 - Oversampling applied to balance activity classes
+- Project website: [ALAMEDA](https://alamedaproject.eu/)
 
 
 
